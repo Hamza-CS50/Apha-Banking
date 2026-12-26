@@ -1,0 +1,6 @@
+{
+  "name": "Alpha Banking",
+  "description": "A simulated smart banking app for kids with a bold neo-brutalist zine-collage design, interactive ALPHA card, quick actions, and spending analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

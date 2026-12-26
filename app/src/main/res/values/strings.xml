@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Alpha Banking</string>
+    <string name="cd_user_avatar">User profile avatar</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_menu">Open menu</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_history">View activity history</string>
+    <string name="cd_toggle_balance">Toggle balance visibility</string>
+    <string name="cd_hand_coin">Hand holding a silver coin</string>
+    <string name="cd_coins_stack">Stacked silver coins</string>
+    <string name="cd_cool_cat">Cool cat wearing white sunglasses</string>
+    <string name="cd_alpha_card">Alpha debit card</string>
+    <string name="cd_deposit_icon">Deposit</string>
+    <string name="cd_buy_crypto_icon">Buy Crypto</string>
+    <string name="cd_swap_icon">Swap</string>
+    <string name="cd_send_icon">Send Money</string>
+    <string name="cd_receive_icon">Receive</string>
+    <string name="cd_spending_donut">Spending breakdown donut chart</string>
+</resources>
